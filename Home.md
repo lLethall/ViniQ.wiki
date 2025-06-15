@@ -4,4 +4,4 @@ Aquí podrás encontrar todas las secciones para poder implementar tu proyecto d
 
 ## Índice de navegación
 
-[Explicación del proyecto](/REDME.md)
+[Explicación del proyecto](/README.md)
