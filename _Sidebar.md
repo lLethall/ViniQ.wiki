@@ -1,5 +1,5 @@
 # Explorador de secciones.
 
-Aqui tienes el acceso directo a todas las secciones principales.
+Aquí tienes el acceso directo a todas las secciones principales.
 
-[Proyecto] (./Proyecto)
+[Proyecto](./Proyecto)
